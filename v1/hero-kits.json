@@ -132,8 +132,8 @@
       "summary": "Blade duelist: short ability rotation + a spirit ult.",
       "imbue": {
         "damage": "Flawless Advance",
-        "cooldown": "Riposte",
-        "cooldown_non_ult": "Disengaging Sigil",
+        "cooldown": "Flawless Advance",
+        "cooldown_non_ult": "Flawless Advance",
         "duration": "Riposte",
         "range": "Flawless Advance",
         "frequent": "Flawless Advance"
@@ -141,7 +141,9 @@
       "primaryInvestment": "spirit",
       "antiHealDelivery": "hybrid",
       "coreItems": [
-        "Spirit Snatch"
+        "Healbane",
+        "Improved Spirit",
+        "Spirit Lifesteal"
       ],
       "abilityMaxPriority": [
         3,
@@ -187,12 +189,13 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Torment Pulse",
-        "Spirit Snatch"
+        "Healbane",
+        "Weapon Shielding"
       ],
       "abilityMaxPriority": [
         1,
-        2,
         3,
+        2,
         4
       ]
     },
@@ -277,7 +280,7 @@
           "coreItems": [
             "Stalker",
             "Headhunter",
-            "Veil Walker"
+            "Spirit Snatch"
           ],
           "abilityMaxPriority": [
             3,
@@ -329,13 +332,13 @@
       "survival": "resist_hp",
       "coreItems": [
         "Lifestrike",
-        "Cultist Sacrifice",
-        "Stalker"
+        "Stalker",
+        "Cultist Sacrifice"
       ],
       "abilityMaxPriority": [
-        2,
         1,
         3,
+        2,
         4
       ]
     },
@@ -364,7 +367,7 @@
         "cooldown": "Return to Shadows",
         "cooldown_non_ult": "Gloom Bombs",
         "duration": "Ava",
-        "range": "Gloom Bombs",
+        "range": "Leaping Slash",
         "frequent": "Gloom Bombs"
       },
       "primaryInvestment": "weapon",
@@ -403,7 +406,7 @@
       },
       "summary": "Pure spirit caster.",
       "imbue": {
-        "damage": "Shining Wonder",
+        "damage": "Radiant Daggers",
         "cooldown": "Dazzling Trick",
         "cooldown_non_ult": "Dazzling Trick",
         "duration": "Light Eater",
@@ -415,8 +418,8 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Torment Pulse",
-        "Healbane"
+        "Healbane",
+        "Torment Pulse"
       ],
       "abilityMaxPriority": [
         3,
@@ -510,6 +513,7 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Stalker",
+        "Bullet Resist Shredder",
         "Kinetic Dash"
       ],
       "abilityMaxPriority": [
@@ -635,7 +639,7 @@
       "imbue": {
         "damage": "Borrowed Decree",
         "cooldown": "Grasping Hands",
-        "cooldown_non_ult": "Jar of Dead",
+        "cooldown_non_ult": "Grasping Hands",
         "duration": "Borrowed Decree",
         "range": "Grasping Hands",
         "charges": "Jar of Dead",
@@ -645,7 +649,8 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Torment Pulse"
+        "Torment Pulse",
+        "Improved Spirit"
       ],
       "abilityMaxPriority": [
         2,
@@ -687,8 +692,7 @@
       "antiHealDelivery": "hybrid",
       "coreItems": [
         "Improved Spirit",
-        "Compress Cooldown",
-        "Mystic Shot"
+        "Compress Cooldown"
       ],
       "abilityMaxPriority": [
         2,
@@ -736,7 +740,8 @@
           },
           "coreItems": [
             "Swift Striker",
-            "Active Reload"
+            "Active Reload",
+            "Bullet Resist Shredder"
           ],
           "abilityMaxPriority": [
             1,
@@ -833,7 +838,7 @@
             "damage": "Powder Keg",
             "cooldown": "Spirit Lasso",
             "cooldown_non_ult": "Bounce Pad",
-            "duration": "Powder Keg",
+            "duration": "Spirit Lasso",
             "range": "Powder Keg",
             "charges": "Powder Keg",
             "frequent": "Powder Keg"
@@ -843,8 +848,8 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Rapid Recharge",
-            "Healbane",
-            "Improved Spirit"
+            "Improved Spirit",
+            "Healbane"
           ],
           "abilityMaxPriority": [
             1,
@@ -887,9 +892,9 @@
           "antiHealDelivery": "gun",
           "survival": "barrier_cleanse",
           "coreItems": [
+            "Bullet Resist Shredder",
             "Rapid Recharge",
-            "Long Range",
-            "Bullet Resist Shredder"
+            "Long Range"
           ],
           "abilityMaxPriority": [
             1,
@@ -936,7 +941,7 @@
           },
           "coreItems": [
             "Improved Spirit",
-            "Swift Striker",
+            "Duration Extender",
             "Spirit Lifesteal"
           ],
           "abilityMaxPriority": [
@@ -1045,7 +1050,8 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Mystic Slow"
+            "Bullet Resist Shredder",
+            "Healing Booster"
           ],
           "abilityMaxPriority": [
             2,
@@ -1146,9 +1152,8 @@
           "antiHealDelivery": "spirit",
           "survival": "resist_hp",
           "coreItems": [
-            "Arcane Surge",
             "Healbane",
-            "Torment Pulse"
+            "Improved Spirit"
           ],
           "abilityMaxPriority": [
             1,
@@ -1180,11 +1185,11 @@
             "cooldown": "Frozen Shelter (190s) and Frost Grenade on rotation"
           },
           "imbue": {
-            "damage": "Arctic Beam",
-            "cooldown": "Frozen Shelter",
+            "damage": "Frost Grenade",
+            "cooldown": "Ice Path",
             "cooldown_non_ult": "Ice Path",
-            "duration": "Arctic Beam",
-            "range": "Frost Grenade",
+            "duration": "Frozen Shelter",
+            "range": "Arctic Beam",
             "charges": "Frost Grenade",
             "frequent": "Frost Grenade"
           },
@@ -1198,9 +1203,8 @@
           "antiHealDelivery": "spirit",
           "survival": "resist_hp",
           "coreItems": [
-            "Improved Spirit",
-            "Healing Booster",
-            "Rapid Recharge"
+            "Healbane",
+            "Healing Booster"
           ],
           "abilityMaxPriority": [
             1,
@@ -1248,7 +1252,8 @@
           "primaryInvestment": "spirit",
           "antiHealDelivery": "spirit",
           "coreItems": [
-            "Spirit Lifesteal"
+            "Spirit Lifesteal",
+            "Mystic Vulnerability"
           ],
           "abilityMaxPriority": [
             1,
@@ -1376,10 +1381,10 @@
           },
           "imbue": {
             "damage": "Mini Turret",
-            "cooldown": "Mini Turret",
+            "cooldown": "Heavy Barrage",
             "cooldown_non_ult": "Spectral Wall",
             "duration": "Heavy Barrage",
-            "range": "Heavy Barrage",
+            "range": "Mini Turret",
             "charges": "Mini Turret",
             "frequent": "Mini Turret"
           },
@@ -1387,12 +1392,13 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
+            "Compress Cooldown",
             "Arcane Surge",
-            "Compress Cooldown"
+            "Mystic Slow"
           ],
           "abilityMaxPriority": [
-            1,
             4,
+            1,
             3,
             2
           ]
@@ -1434,8 +1440,8 @@
             "Swift Striker"
           ],
           "abilityMaxPriority": [
-            1,
             4,
+            1,
             3,
             2
           ]
@@ -1512,21 +1518,21 @@
         "duration": "Fire Scarabs",
         "range": "Dust Devil",
         "charges": "Fire Scarabs",
-        "frequent": "Fire Scarabs"
+        "frequent": "Djinn's Mark"
       },
       "primaryInvestment": "weapon",
       "antiHealDelivery": "hybrid",
       "survival": "barrier_cleanse",
       "coreItems": [
         "Healbane",
-        "Mystic Vulnerability",
-        "Compress Cooldown"
+        "Suppressor",
+        "Mystic Vulnerability"
       ],
       "abilityMaxPriority": [
         3,
-        1,
         2,
-        4
+        4,
+        1
       ]
     },
     "Mo & Krill": {
@@ -1564,7 +1570,7 @@
       "coreItems": [
         "Quicksilver Reload",
         "Torment Pulse",
-        "Cold Front"
+        "Healbane"
       ],
       "abilityMaxPriority": [
         2,
@@ -1745,7 +1751,7 @@
           "imbue": {
             "damage": "Kinetic Carbine",
             "cooldown": "Kinetic Carbine",
-            "cooldown_non_ult": "Pulse Grenade",
+            "cooldown_non_ult": "Kinetic Carbine",
             "duration": "Pulse Grenade",
             "range": "Pulse Grenade",
             "charges": "Time Wall",
@@ -1756,8 +1762,8 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Sharpshooter",
-            "Tankbuster",
-            "Opening Rounds"
+            "Opening Rounds",
+            "Long Range"
           ],
           "abilityMaxPriority": [
             2,
@@ -1950,9 +1956,8 @@
       "primaryInvestment": "weapon",
       "antiHealDelivery": "hybrid",
       "coreItems": [
-        "Opening Rounds",
         "Fortitude",
-        "Cultist Sacrifice"
+        "Opening Rounds"
       ],
       "abilityMaxPriority": [
         1,
@@ -2040,13 +2045,13 @@
             "damage": "Lightning Ball",
             "cooldown": "Lightning Ball",
             "cooldown_non_ult": "Static Charge",
-            "duration": "Lightning Ball",
+            "duration": "Power Surge",
             "range": "Lightning Ball",
             "charges": "Lightning Ball",
             "frequent": "Lightning Ball"
           },
           "coreItems": [
-            "Healbane"
+            "Spirit Lifesteal"
           ],
           "abilityMaxPriority": [
             3,
@@ -2143,8 +2148,8 @@
           "survival": "resist_hp",
           "coreItems": [
             "Healbane",
-            "Decay",
-            "Healing Booster"
+            "Mystic Vulnerability",
+            "Spirit Lifesteal"
           ],
           "abilityMaxPriority": [
             1,
@@ -2187,9 +2192,9 @@
           "antiHealDelivery": "gun",
           "survival": "resist_hp",
           "coreItems": [
-            "Bullet Resist Shredder",
-            "Hunter's Aura",
-            "Decay"
+            "Cold Front",
+            "Healbane",
+            "Dispel Magic"
           ],
           "abilityMaxPriority": [
             1,
@@ -2235,7 +2240,7 @@
       "coreItems": [
         "Stalker",
         "Point Blank",
-        "Slowing Hex"
+        "Lifestrike"
       ],
       "abilityMaxPriority": [
         4,
@@ -2271,7 +2276,7 @@
             "damage": "Vexing Bolt",
             "cooldown": "Spectral Assistant",
             "cooldown_non_ult": "Rabbit Hex",
-            "duration": "Rabbit Hex",
+            "duration": "Spectral Assistant",
             "range": "Vexing Bolt",
             "frequent": "Vexing Bolt"
           },
@@ -2279,14 +2284,15 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
+            "Rapid Recharge",
             "Improved Spirit",
-            "Rapid Recharge"
+            "Boundless Spirit"
           ],
           "abilityMaxPriority": [
             2,
             1,
-            4,
-            3
+            3,
+            4
           ]
         },
         "hex_support": {
@@ -2323,14 +2329,14 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Improved Spirit",
-            "Rapid Recharge"
+            "Rapid Recharge",
+            "Improved Spirit"
           ],
           "abilityMaxPriority": [
             2,
             1,
-            4,
-            3
+            3,
+            4
           ]
         }
       }
@@ -2355,7 +2361,7 @@
       "summary": "Area control strategist (less certain profile: many per-level scalings).",
       "imbue": {
         "damage": "Setup Bishop",
-        "cooldown": "Develop Queen",
+        "cooldown": "Setup Bishop",
         "cooldown_non_ult": "Rook Battery",
         "duration": "Kingside Knight",
         "range": "Setup Bishop",
@@ -2371,14 +2377,14 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Compress Cooldown",
-        "Improved Spirit"
+        "Improved Spirit",
+        "Compress Cooldown"
       ],
       "abilityMaxPriority": [
         1,
-        3,
         2,
-        4
+        4,
+        3
       ]
     },
     "The Doorman": {
@@ -2513,7 +2519,7 @@
       "coreItems": [
         "Healing Booster",
         "Spirit Lifesteal",
-        "Torment Pulse"
+        "Improved Spirit"
       ],
       "abilityMaxPriority": [
         1,
@@ -2565,7 +2571,8 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Rapid Recharge",
-        "Opening Rounds"
+        "Long Range",
+        "Swift Striker"
       ],
       "abilityMaxPriority": [
         1,
@@ -2602,8 +2609,8 @@
         "damage": "Flow State",
         "cooldown": "Abstract Landscape",
         "cooldown_non_ult": "Still Life",
-        "duration": "Still Life",
-        "range": "Abstract Landscape",
+        "duration": "Abstract Landscape",
+        "range": "Living Ink",
         "charges": "Living Ink",
         "frequent": "Living Ink"
       },
@@ -2611,8 +2618,8 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Healbane",
-        "Rapid Recharge"
+        "Improved Spirit",
+        "Healbane"
       ],
       "abilityMaxPriority": [
         1,
@@ -2650,7 +2657,7 @@
             "damage": "Splatter",
             "cooldown": "Splatter",
             "cooldown_non_ult": "The Cube",
-            "duration": "Goo Ball",
+            "duration": "The Cube",
             "range": "Splatter",
             "charges": "Puddle Punch",
             "frequent": "Splatter"
@@ -2742,7 +2749,7 @@
         "damage": "Screwjab Dagger",
         "cooldown": "Petrifying Bola",
         "cooldown_non_ult": "Lethal Venom",
-        "range": "Lethal Venom",
+        "range": "Petrifying Bola",
         "charges": "Screwjab Dagger",
         "frequent": "Screwjab Dagger"
       },
@@ -2755,9 +2762,9 @@
       "primaryInvestment": "weapon",
       "antiHealDelivery": "hybrid",
       "coreItems": [
-        "Split Shot",
+        "Bullet Resist Shredder",
         "Quicksilver Reload",
-        "Bullet Resist Shredder"
+        "Tesla Bullets"
       ],
       "abilityMaxPriority": [
         3,
@@ -2955,9 +2962,9 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
+            "Spirit Lifesteal",
             "Healbane",
-            "Spirit Snatch",
-            "Spirit Lifesteal"
+            "Spirit Snatch"
           ],
           "abilityMaxPriority": [
             2,
