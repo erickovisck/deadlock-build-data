@@ -33,7 +33,7 @@
     "Rat King": { "first": ["Bullet Resilience", "Dispel Magic", "Decay"], "alternatives": ["Metal Skin", "Toxic Bullets", "Plated Armor", "Tank Buster", "Siphon Bullets", "Cursed Relic", "Enduring Speed"] },
     "Rem": { "first": ["Counterspell", "Slowing Hex", "Monster Rounds"], "alternatives": ["Healbane", "Indomitable", "Toxic Bullets", "Silence Wave", "Spirit Burn"] },
     "Seven": { "first": ["Knockdown", "Spirit Shielding", "Spellbreaker"], "alternatives": ["Dispel Magic", "Cursed Relic", "Lightning Scroll", "Suppressor", "Unstoppable", "Witchmail", "Spirit Resilience", "Indomitable"] },
-    "Shiv": { "first": ["Dispel Magic", "Slowing Hex", "Decay"], "alternatives": ["Healbane", "Debuff Reducer", "Counterspell", "Inhibitor", "Silencer", "Spirit Shielding", "Witchmail", "Cursed Relic"] },
+    "Shiv": { "first": ["Dispel Magic", "Slowing Hex", "Decay"], "alternatives": ["Healbane", "Debuff Reducer", "Counterspell", "Inhibitor", "Silencer", "Witchmail", "Spirit Shielding", "Cursed Relic"] },
     "Silver": { "first": ["Metal Skin", "Slowing Hex", "Disarming Hex"], "alternatives": ["Decay", "Toxic Bullets", "Reactive Barrier", "Warp Stone", "Cursed Relic", "Return Fire", "Healbane"] },
     "Sinclair": { "first": ["Slowing Hex", "Spirit Shielding", "Counterspell"], "alternatives": ["Knockdown", "Stamina Mastery", "Spellbreaker", "Unstoppable"] },
     "Solomon": { "first": ["Reactive Barrier", "Spirit Shielding", "Debuff Reducer"], "alternatives": ["Counterspell", "Spirit Resilience", "Dispel Magic", "Spellbreaker", "Indomitable", "Unstoppable"] },
