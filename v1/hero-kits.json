@@ -147,9 +147,9 @@
       ],
       "abilityMaxPriority": [
         3,
-        1,
+        2,
         4,
-        2
+        1
       ],
       "survival": "resist_hp"
     },
@@ -513,8 +513,7 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Stalker",
-        "Bullet Resist Shredder",
-        "Kinetic Dash"
+        "Bullet Resist Shredder"
       ],
       "abilityMaxPriority": [
         1,
@@ -740,8 +739,7 @@
           },
           "coreItems": [
             "Swift Striker",
-            "Active Reload",
-            "Bullet Resist Shredder"
+            "Active Reload"
           ],
           "abilityMaxPriority": [
             1,
@@ -1766,9 +1764,9 @@
             "Long Range"
           ],
           "abilityMaxPriority": [
-            2,
             3,
             4,
+            2,
             1
           ]
         },
@@ -1809,9 +1807,9 @@
             "Stamina Mastery"
           ],
           "abilityMaxPriority": [
-            2,
             3,
             4,
+            2,
             1
           ]
         }
@@ -2111,7 +2109,7 @@
       }
     },
     "Shiv": {
-      "defaultArchetype": "brawler_gun",
+      "defaultArchetype": "knives_spirit",
       "archetypes": {
         "knives_spirit": {
           "name": "Spirit / Slice and Dice",
@@ -2475,8 +2473,8 @@
         "Fortitude"
       ],
       "abilityMaxPriority": [
-        2,
         4,
+        2,
         1,
         3
       ],
