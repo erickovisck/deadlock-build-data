@@ -332,8 +332,8 @@
       "survival": "resist_hp",
       "coreItems": [
         "Lifestrike",
-        "Stalker",
-        "Cultist Sacrifice"
+        "Cultist Sacrifice",
+        "Stalker"
       ],
       "abilityMaxPriority": [
         1,
@@ -739,7 +739,8 @@
           },
           "coreItems": [
             "Swift Striker",
-            "Active Reload"
+            "Active Reload",
+            "Bullet Resist Shredder"
           ],
           "abilityMaxPriority": [
             1,
@@ -1048,8 +1049,7 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Bullet Resist Shredder",
-            "Healing Booster"
+            "Healbane"
           ],
           "abilityMaxPriority": [
             3,
@@ -1626,10 +1626,10 @@
         "Healing Booster"
       ],
       "abilityMaxPriority": [
-        4,
         1,
-        3,
-        2
+        4,
+        2,
+        3
       ]
     },
     "Paige": {
@@ -2237,8 +2237,7 @@
       "survival": "resist_hp",
       "coreItems": [
         "Stalker",
-        "Point Blank",
-        "Lifestrike"
+        "Point Blank"
       ],
       "abilityMaxPriority": [
         4,
@@ -2817,7 +2816,7 @@
           "coreItems": [
             "Opening Rounds",
             "Titanic Magazine",
-            "Swift Striker"
+            "Quicksilver Reload"
           ],
           "abilityMaxPriority": [
             1,
