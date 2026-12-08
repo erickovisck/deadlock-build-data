@@ -2912,8 +2912,7 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Quicksilver Reload",
-        "Tesla Bullets",
-        "Surge of Power"
+        "Tesla Bullets"
       ],
       "abilityMaxPriority": [
         3,
