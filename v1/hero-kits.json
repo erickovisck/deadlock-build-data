@@ -141,9 +141,9 @@
       "primaryInvestment": "spirit",
       "antiHealDelivery": "hybrid",
       "coreItems": [
-        "Healbane",
         "Improved Spirit",
-        "Spirit Lifesteal"
+        "Spirit Lifesteal",
+        "Cold Front"
       ],
       "abilityMaxPriority": [
         3,
@@ -332,8 +332,7 @@
       "survival": "resist_hp",
       "coreItems": [
         "Lifestrike",
-        "Cultist Sacrifice",
-        "Stalker"
+        "Cultist Sacrifice"
       ],
       "abilityMaxPriority": [
         1,
@@ -407,7 +406,7 @@
       "summary": "Pure spirit caster.",
       "imbue": {
         "damage": "Radiant Daggers",
-        "cooldown": "Dazzling Trick",
+        "cooldown": "Radiant Daggers",
         "cooldown_non_ult": "Dazzling Trick",
         "duration": "Light Eater",
         "range": "Radiant Daggers",
@@ -418,8 +417,7 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Healbane",
-        "Torment Pulse"
+        "Healbane"
       ],
       "abilityMaxPriority": [
         3,
@@ -892,8 +890,8 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Bullet Resist Shredder",
-            "Rapid Recharge",
-            "Long Range"
+            "Sharpshooter",
+            "Headhunter"
           ],
           "abilityMaxPriority": [
             1,
@@ -1012,7 +1010,7 @@
       }
     },
     "Ivy": {
-      "defaultArchetype": "kudzu_gun",
+      "defaultArchetype": "thorns_spirit",
       "archetypes": {
         "thorns_spirit": {
           "name": "Spirit / Entangling Thorns",
@@ -1038,9 +1036,9 @@
           },
           "imbue": {
             "damage": "Entangling Thorns",
-            "cooldown": "Stone Form",
+            "cooldown": "Air Drop",
             "cooldown_non_ult": "Stone Form",
-            "duration": "Stone Form",
+            "duration": "Air Drop",
             "range": "Entangling Thorns",
             "charges": "Entangling Thorns",
             "frequent": "Entangling Thorns"
@@ -1049,7 +1047,8 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Healbane"
+            "Healbane",
+            "Slowing Hex"
           ],
           "abilityMaxPriority": [
             3,
@@ -1085,7 +1084,7 @@
             "cooldown": "Air Drop",
             "cooldown_non_ult": "Stone Form",
             "duration": "Air Drop",
-            "range": "Air Drop",
+            "range": "Kudzu Connection",
             "charges": "Entangling Thorns",
             "frequent": "Entangling Thorns"
           },
@@ -1094,8 +1093,8 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Titanic Magazine",
-            "Tesla Bullets",
-            "Active Reload"
+            "Active Reload",
+            "Tesla Bullets"
           ],
           "abilityMaxPriority": [
             3,
@@ -1184,7 +1183,7 @@
           },
           "imbue": {
             "damage": "Frost Grenade",
-            "cooldown": "Ice Path",
+            "cooldown": "Frost Grenade",
             "cooldown_non_ult": "Ice Path",
             "duration": "Frozen Shelter",
             "range": "Arctic Beam",
@@ -1201,8 +1200,8 @@
           "antiHealDelivery": "spirit",
           "survival": "resist_hp",
           "coreItems": [
-            "Healbane",
-            "Healing Booster"
+            "Healing Booster",
+            "Improved Spirit"
           ],
           "abilityMaxPriority": [
             1,
@@ -1390,7 +1389,7 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Compress Cooldown",
+            "Mystic Vulnerability",
             "Arcane Surge",
             "Mystic Slow"
           ],
@@ -1522,8 +1521,8 @@
       "antiHealDelivery": "hybrid",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Healbane",
         "Suppressor",
+        "Healbane",
         "Mystic Vulnerability"
       ],
       "abilityMaxPriority": [
@@ -1633,7 +1632,7 @@
       ]
     },
     "Paige": {
-      "defaultArchetype": "bookwyrm_spirit",
+      "defaultArchetype": "support_barrier",
       "archetypes": {
         "support_barrier": {
           "name": "Support / Plot Armor",
@@ -1711,6 +1710,7 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
+            "Guardian Ward",
             "Compress Cooldown"
           ],
           "abilityMaxPriority": [
@@ -1760,8 +1760,8 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Sharpshooter",
-            "Opening Rounds",
-            "Long Range"
+            "Fortitude",
+            "Opening Rounds"
           ],
           "abilityMaxPriority": [
             3,
@@ -1793,7 +1793,7 @@
           },
           "imbue": {
             "damage": "Kinetic Carbine",
-            "cooldown": "Pulse Grenade",
+            "cooldown": "Paradoxical Swap",
             "cooldown_non_ult": "Pulse Grenade",
             "duration": "Pulse Grenade",
             "range": "Pulse Grenade",
@@ -1804,7 +1804,9 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Stamina Mastery"
+            "Slowing Hex",
+            "Superior Duration",
+            "Cold Front"
           ],
           "abilityMaxPriority": [
             3,
@@ -1849,6 +1851,7 @@
             "frequent": "Flying Cloak"
           },
           "coreItems": [
+            "Cold Front",
             "Compress Cooldown"
           ],
           "abilityMaxPriority": [
@@ -2229,7 +2232,7 @@
         "cooldown": "Lycan Curse",
         "cooldown_non_ult": "Slam Fire",
         "duration": "Lycan Curse",
-        "range": "Entangling Bola",
+        "range": "Boot Kick",
         "frequent": "Slam Fire"
       },
       "primaryInvestment": "weapon",
@@ -2237,7 +2240,7 @@
       "survival": "resist_hp",
       "coreItems": [
         "Stalker",
-        "Point Blank"
+        "Hunter's Aura"
       ],
       "abilityMaxPriority": [
         4,
@@ -2318,7 +2321,7 @@
             "damage": "Vexing Bolt",
             "cooldown": "Audience Participation",
             "cooldown_non_ult": "Rabbit Hex",
-            "duration": "Rabbit Hex",
+            "duration": "Spectral Assistant",
             "range": "Vexing Bolt",
             "frequent": "Vexing Bolt"
           },
@@ -2326,8 +2329,7 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Rapid Recharge",
-            "Improved Spirit"
+            "Rapid Recharge"
           ],
           "abilityMaxPriority": [
             1,
@@ -2469,7 +2471,9 @@
       "primaryInvestment": "weapon",
       "antiHealDelivery": "gun",
       "coreItems": [
-        "Fortitude"
+        "Fortitude",
+        "Swift Striker",
+        "Cultist Sacrifice"
       ],
       "abilityMaxPriority": [
         4,
@@ -2568,8 +2572,7 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Rapid Recharge",
-        "Long Range",
-        "Swift Striker"
+        "Long Range"
       ],
       "abilityMaxPriority": [
         1,
@@ -2616,7 +2619,7 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Improved Spirit",
-        "Healbane"
+        "Cold Front"
       ],
       "abilityMaxPriority": [
         1,
@@ -2663,7 +2666,6 @@
           "antiHealDelivery": "spirit",
           "survival": "resist_hp",
           "coreItems": [
-            "Improved Spirit",
             "Arcane Surge"
           ],
           "abilityMaxPriority": [
@@ -2759,9 +2761,9 @@
       "primaryInvestment": "weapon",
       "antiHealDelivery": "hybrid",
       "coreItems": [
-        "Bullet Resist Shredder",
         "Quicksilver Reload",
-        "Tesla Bullets"
+        "Tesla Bullets",
+        "Bullet Resist Shredder"
       ],
       "abilityMaxPriority": [
         3,
@@ -2814,9 +2816,9 @@
           "antiHealDelivery": "hybrid",
           "survival": "resist_hp",
           "coreItems": [
-            "Opening Rounds",
             "Titanic Magazine",
-            "Quicksilver Reload"
+            "Quicksilver Reload",
+            "Swift Striker"
           ],
           "abilityMaxPriority": [
             1,
@@ -2958,8 +2960,8 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Spirit Lifesteal",
             "Healbane",
+            "Spirit Lifesteal",
             "Spirit Snatch"
           ],
           "abilityMaxPriority": [
