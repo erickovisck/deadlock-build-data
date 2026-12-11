@@ -143,7 +143,7 @@
       "coreItems": [
         "Improved Spirit",
         "Spirit Lifesteal",
-        "Cold Front"
+        "Healbane"
       ],
       "abilityMaxPriority": [
         3,
@@ -844,9 +844,7 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Rapid Recharge",
-            "Improved Spirit",
-            "Healbane"
+            "Rapid Recharge"
           ],
           "abilityMaxPriority": [
             1,
@@ -1201,7 +1199,8 @@
           "survival": "resist_hp",
           "coreItems": [
             "Healing Booster",
-            "Improved Spirit"
+            "Slowing Hex",
+            "Rapid Recharge"
           ],
           "abilityMaxPriority": [
             1,
@@ -1389,9 +1388,7 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Mystic Vulnerability",
-            "Arcane Surge",
-            "Mystic Slow"
+            "Mystic Vulnerability"
           ],
           "abilityMaxPriority": [
             4,
@@ -1632,7 +1629,7 @@
       ]
     },
     "Paige": {
-      "defaultArchetype": "support_barrier",
+      "defaultArchetype": "bookwyrm_spirit",
       "archetypes": {
         "support_barrier": {
           "name": "Support / Plot Armor",
@@ -1851,8 +1848,8 @@
             "frequent": "Flying Cloak"
           },
           "coreItems": [
-            "Cold Front",
-            "Compress Cooldown"
+            "Compress Cooldown",
+            "Cold Front"
           ],
           "abilityMaxPriority": [
             2,
@@ -2056,8 +2053,8 @@
           ],
           "abilityMaxPriority": [
             3,
-            4,
             1,
+            4,
             2
           ],
           "primaryInvestment": "spirit",
@@ -2096,8 +2093,8 @@
           },
           "abilityMaxPriority": [
             3,
-            4,
             1,
+            4,
             2
           ],
           "primaryInvestment": "weapon",
@@ -2472,8 +2469,7 @@
       "antiHealDelivery": "gun",
       "coreItems": [
         "Fortitude",
-        "Swift Striker",
-        "Cultist Sacrifice"
+        "Swift Striker"
       ],
       "abilityMaxPriority": [
         4,
