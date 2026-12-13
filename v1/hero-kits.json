@@ -937,7 +937,7 @@
           "coreItems": [
             "Improved Spirit",
             "Duration Extender",
-            "Spirit Lifesteal"
+            "Swift Striker"
           ],
           "abilityMaxPriority": [
             3,
@@ -1148,7 +1148,8 @@
           "survival": "resist_hp",
           "coreItems": [
             "Improved Spirit",
-            "Healbane"
+            "Healbane",
+            "Torment Pulse"
           ],
           "abilityMaxPriority": [
             1,
