@@ -148,8 +148,8 @@
       "abilityMaxPriority": [
         3,
         2,
-        4,
-        1
+        1,
+        4
       ],
       "survival": "resist_hp"
     },
@@ -189,8 +189,8 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Torment Pulse",
-        "Healbane",
-        "Weapon Shielding"
+        "Weapon Shielding",
+        "Healbane"
       ],
       "abilityMaxPriority": [
         1,
@@ -737,8 +737,7 @@
           },
           "coreItems": [
             "Swift Striker",
-            "Active Reload",
-            "Bullet Resist Shredder"
+            "Active Reload"
           ],
           "abilityMaxPriority": [
             1,
@@ -844,7 +843,8 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Rapid Recharge"
+            "Rapid Recharge",
+            "Improved Spirit"
           ],
           "abilityMaxPriority": [
             1,
@@ -1200,8 +1200,7 @@
           "survival": "resist_hp",
           "coreItems": [
             "Healing Booster",
-            "Slowing Hex",
-            "Rapid Recharge"
+            "Improved Spirit"
           ],
           "abilityMaxPriority": [
             1,
@@ -1474,8 +1473,8 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Quicksilver Reload",
         "Improved Spirit",
+        "Quicksilver Reload",
         "Stamina Mastery"
       ],
       "abilityMaxPriority": [
@@ -1555,7 +1554,7 @@
       "imbue": {
         "damage": "Burrow",
         "cooldown": "Scorn",
-        "cooldown_non_ult": "Scorn",
+        "cooldown_non_ult": "Sand Blast",
         "duration": "Combo",
         "range": "Scorn",
         "frequent": "Scorn"
@@ -1850,8 +1849,7 @@
             "frequent": "Flying Cloak"
           },
           "coreItems": [
-            "Compress Cooldown",
-            "Cold Front"
+            "Compress Cooldown"
           ],
           "abilityMaxPriority": [
             2,
@@ -2136,7 +2134,7 @@
           },
           "imbue": {
             "damage": "Slice and Dice",
-            "cooldown": "Serrated Knives",
+            "cooldown": "Slice and Dice",
             "cooldown_non_ult": "Bloodletting",
             "duration": "Serrated Knives",
             "range": "Slice and Dice",
@@ -2147,13 +2145,13 @@
           "antiHealDelivery": "spirit",
           "survival": "resist_hp",
           "coreItems": [
-            "Healbane",
             "Mystic Vulnerability",
-            "Spirit Lifesteal"
+            "Healbane",
+            "Cold Front"
           ],
           "abilityMaxPriority": [
-            1,
             2,
+            1,
             4,
             3
           ]
@@ -2197,8 +2195,8 @@
             "Dispel Magic"
           ],
           "abilityMaxPriority": [
-            1,
             2,
+            1,
             4,
             3
           ]
@@ -2471,8 +2469,8 @@
       "antiHealDelivery": "gun",
       "coreItems": [
         "Fortitude",
-        "Swift Striker",
-        "Cultist Sacrifice"
+        "Cultist Sacrifice",
+        "Swift Striker"
       ],
       "abilityMaxPriority": [
         4,
@@ -2617,8 +2615,7 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Improved Spirit",
-        "Cold Front"
+        "Improved Spirit"
       ],
       "abilityMaxPriority": [
         1,
