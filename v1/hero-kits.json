@@ -453,7 +453,7 @@
         "cooldown": "Chimera Mk1",
         "cooldown_non_ult": "Chimera Mk1",
         "duration": "Jettison Fuel",
-        "range": "Strix Salvo",
+        "range": "Chimera Mk1",
         "frequent": "Strix Salvo"
       },
       "primaryInvestment": "spirit",
@@ -1181,7 +1181,7 @@
             "cooldown": "Frozen Shelter (190s) and Frost Grenade on rotation"
           },
           "imbue": {
-            "damage": "Frost Grenade",
+            "damage": "Arctic Beam",
             "cooldown": "Frost Grenade",
             "cooldown_non_ult": "Ice Path",
             "duration": "Frozen Shelter",
@@ -1200,7 +1200,8 @@
           "survival": "resist_hp",
           "coreItems": [
             "Healing Booster",
-            "Improved Spirit"
+            "Improved Spirit",
+            "Rapid Recharge"
           ],
           "abilityMaxPriority": [
             1,
@@ -2469,8 +2470,7 @@
       "antiHealDelivery": "gun",
       "coreItems": [
         "Fortitude",
-        "Cultist Sacrifice",
-        "Swift Striker"
+        "Cultist Sacrifice"
       ],
       "abilityMaxPriority": [
         4,
@@ -2521,9 +2521,9 @@
       ],
       "abilityMaxPriority": [
         1,
-        4,
+        3,
         2,
-        3
+        4
       ]
     },
     "Vindicta": {
