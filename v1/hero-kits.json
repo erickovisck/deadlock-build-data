@@ -280,7 +280,7 @@
           "coreItems": [
             "Stalker",
             "Headhunter",
-            "Spirit Snatch"
+            "Veil Walker"
           ],
           "abilityMaxPriority": [
             3,
@@ -331,8 +331,7 @@
       "antiHealDelivery": "gun",
       "survival": "resist_hp",
       "coreItems": [
-        "Lifestrike",
-        "Cultist Sacrifice"
+        "Lifestrike"
       ],
       "abilityMaxPriority": [
         1,
@@ -417,7 +416,8 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Healbane"
+        "Healbane",
+        "Weapon Shielding"
       ],
       "abilityMaxPriority": [
         3,
@@ -646,7 +646,6 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Torment Pulse",
         "Improved Spirit"
       ],
       "abilityMaxPriority": [
@@ -680,7 +679,7 @@
         "damage": "Charged Shot",
         "cooldown": "Guided Owl",
         "cooldown_non_ult": "Spirit Snare",
-        "duration": "Rain of Arrows",
+        "duration": "Spirit Snare",
         "range": "Charged Shot",
         "charges": "Charged Shot",
         "frequent": "Charged Shot"
@@ -689,7 +688,8 @@
       "antiHealDelivery": "hybrid",
       "coreItems": [
         "Improved Spirit",
-        "Compress Cooldown"
+        "Compress Cooldown",
+        "Swift Striker"
       ],
       "abilityMaxPriority": [
         2,
@@ -807,7 +807,7 @@
       }
     },
     "Holliday": {
-      "defaultArchetype": "rifle_gun",
+      "defaultArchetype": "keg_spirit",
       "archetypes": {
         "keg_spirit": {
           "name": "Spirit / Powder Keg and Crackshot",
@@ -843,8 +843,7 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Rapid Recharge",
-            "Improved Spirit"
+            "Rapid Recharge"
           ],
           "abilityMaxPriority": [
             1,
@@ -888,8 +887,8 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Bullet Resist Shredder",
-            "Sharpshooter",
-            "Headhunter"
+            "Headhunter",
+            "Surge of Power"
           ],
           "abilityMaxPriority": [
             1,
@@ -1050,9 +1049,9 @@
           ],
           "abilityMaxPriority": [
             3,
-            2,
             1,
-            4
+            4,
+            2
           ]
         },
         "kudzu_gun": {
@@ -1091,14 +1090,14 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Titanic Magazine",
-            "Active Reload",
-            "Tesla Bullets"
+            "Tesla Bullets",
+            "Capacitor"
           ],
           "abilityMaxPriority": [
             3,
-            2,
             1,
-            4
+            4,
+            2
           ]
         }
       }
@@ -1148,7 +1147,6 @@
           "survival": "resist_hp",
           "coreItems": [
             "Improved Spirit",
-            "Healbane",
             "Torment Pulse"
           ],
           "abilityMaxPriority": [
@@ -1389,7 +1387,8 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Mystic Vulnerability"
+            "Mystic Vulnerability",
+            "Compress Cooldown"
           ],
           "abilityMaxPriority": [
             4,
@@ -1430,9 +1429,9 @@
           "antiHealDelivery": "gun",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Fleetfoot",
             "Intensifying Magazine",
-            "Swift Striker"
+            "Swift Striker",
+            "Quicksilver Reload"
           ],
           "abilityMaxPriority": [
             4,
@@ -1620,8 +1619,8 @@
       },
       "coreItems": [
         "Titanic Magazine",
-        "Kinetic Dash",
-        "Healing Booster"
+        "Healing Booster",
+        "Kinetic Dash"
       ],
       "abilityMaxPriority": [
         1,
@@ -2042,7 +2041,7 @@
           "summary": "Area caster; Power Surge allows a gun build.",
           "imbue": {
             "damage": "Lightning Ball",
-            "cooldown": "Lightning Ball",
+            "cooldown": "Storm Cloud",
             "cooldown_non_ult": "Static Charge",
             "duration": "Power Surge",
             "range": "Lightning Ball",
@@ -2192,8 +2191,8 @@
           "survival": "resist_hp",
           "coreItems": [
             "Cold Front",
-            "Healbane",
-            "Dispel Magic"
+            "Dispel Magic",
+            "Healbane"
           ],
           "abilityMaxPriority": [
             2,
@@ -2284,7 +2283,7 @@
           "coreItems": [
             "Rapid Recharge",
             "Improved Spirit",
-            "Boundless Spirit"
+            "Fortitude"
           ],
           "abilityMaxPriority": [
             1,
@@ -2470,6 +2469,7 @@
       "antiHealDelivery": "gun",
       "coreItems": [
         "Fortitude",
+        "Fleetfoot",
         "Cultist Sacrifice"
       ],
       "abilityMaxPriority": [
@@ -2505,7 +2505,7 @@
       "imbue": {
         "damage": "Pain Battery",
         "cooldown": "Shocking Reanimation",
-        "cooldown_non_ult": "Jumpstart",
+        "cooldown_non_ult": "Pain Battery",
         "duration": "Aura of Suffering",
         "range": "Aura of Suffering",
         "charges": "Jumpstart",
@@ -2515,8 +2515,8 @@
       "antiHealDelivery": "spirit",
       "survival": "resist_hp",
       "coreItems": [
-        "Healing Booster",
         "Spirit Lifesteal",
+        "Healing Booster",
         "Improved Spirit"
       ],
       "abilityMaxPriority": [
@@ -2569,7 +2569,8 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Rapid Recharge",
-        "Long Range"
+        "Long Range",
+        "Opening Rounds"
       ],
       "abilityMaxPriority": [
         1,
@@ -2651,7 +2652,7 @@
           },
           "imbue": {
             "damage": "Splatter",
-            "cooldown": "Splatter",
+            "cooldown": "Goo Ball",
             "cooldown_non_ult": "The Cube",
             "duration": "The Cube",
             "range": "Splatter",
@@ -2758,8 +2759,8 @@
       "antiHealDelivery": "hybrid",
       "coreItems": [
         "Quicksilver Reload",
-        "Tesla Bullets",
-        "Bullet Resist Shredder"
+        "Bullet Resist Shredder",
+        "Tesla Bullets"
       ],
       "abilityMaxPriority": [
         3,
@@ -2910,7 +2911,8 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Quicksilver Reload",
-        "Tesla Bullets"
+        "Tesla Bullets",
+        "Surge of Power"
       ],
       "abilityMaxPriority": [
         3,
