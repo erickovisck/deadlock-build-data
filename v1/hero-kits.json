@@ -1048,10 +1048,10 @@
             "Slowing Hex"
           ],
           "abilityMaxPriority": [
+            2,
             3,
-            1,
             4,
-            2
+            1
           ]
         },
         "kudzu_gun": {
@@ -1094,10 +1094,10 @@
             "Capacitor"
           ],
           "abilityMaxPriority": [
+            2,
             3,
-            1,
             4,
-            2
+            1
           ]
         }
       }
@@ -1790,8 +1790,8 @@
             "duration": "Time Wall holds for longer"
           },
           "imbue": {
-            "damage": "Kinetic Carbine",
-            "cooldown": "Paradoxical Swap",
+            "damage": "Pulse Grenade",
+            "cooldown": "Pulse Grenade",
             "cooldown_non_ult": "Pulse Grenade",
             "duration": "Pulse Grenade",
             "range": "Pulse Grenade",
@@ -1804,7 +1804,7 @@
           "coreItems": [
             "Slowing Hex",
             "Superior Duration",
-            "Cold Front"
+            "Duration Extender"
           ],
           "abilityMaxPriority": [
             3,
@@ -2958,9 +2958,9 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
+            "Spirit Snatch",
             "Healbane",
-            "Spirit Lifesteal",
-            "Spirit Snatch"
+            "Spirit Lifesteal"
           ],
           "abilityMaxPriority": [
             2,
