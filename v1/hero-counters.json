@@ -15,7 +15,7 @@
     "Dynamo": { "first": ["Unstoppable", "Slowing Hex", "Warp Stone"], "alternatives": ["Diviner's Kevlar", "Knockdown", "Metal Skin", "Silence Wave", "Cheat Death", "Cursed Relic", "Spellbreaker", "Debuff Reducer"] },
     "Graves": { "first": ["Monster Rounds", "Dispel Magic", "Ricochet"], "alternatives": ["Return Fire", "Reactive Barrier", "Spirit Burn", "Healbane", "Restorative Locket", "Spirit Shielding"] },
     "Grey Talon": { "first": ["Spellbreaker", "Knockdown", "Phantom Strike"], "alternatives": ["Counterspell", "Rusted Barrel", "Slowing Hex", "Spirit Shielding", "Dispel Magic", "Spirit Resilience"] },
-    "Haze": { "first": ["Plated Armor", "Metal Skin", "Juggernaut"], "alternatives": ["Reactive Barrier", "Indomitable", "Suppressor", "Return Fire", "Dispel Magic", "Cursed Relic", "Bullet Resilience", "Weapon Shielding"] },
+    "Haze": { "first": ["Plated Armor", "Metal Skin", "Juggernaut"], "alternatives": ["Reactive Barrier", "Indomitable", "Suppressor", "Dispel Magic", "Return Fire", "Cursed Relic", "Bullet Resilience", "Weapon Shielding"] },
     "Holliday": { "first": ["Indomitable", "Slowing Hex", "Counterspell"], "alternatives": ["Vortex Web", "Phantom Strike", "Debuff Reducer", "Spirit Shielding", "Reactive Barrier", "Spirit Resilience", "Rescue Beam", "Knockdown"] },
     "Infernus": { "first": ["Dispel Magic", "Plated Armor", "Debuff Reducer"], "alternatives": ["Witchmail", "Counterspell", "Suppressor", "Vortex Web", "Enchanter's Emblem", "Juggernaut", "Spirit Sap", "Spirit Resilience"] },
     "Ivy": { "first": ["Counterspell", "Dispel Magic", "Unstoppable"], "alternatives": ["Silence Wave", "Suppressor", "Divine Barrier", "Knockdown", "Reactive Barrier", "Metal Skin", "Spirit Burn"] },

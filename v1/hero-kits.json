@@ -189,8 +189,7 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Torment Pulse",
-        "Weapon Shielding",
-        "Healbane"
+        "Weapon Shielding"
       ],
       "abilityMaxPriority": [
         1,
@@ -496,7 +495,7 @@
         "damage": "Rend",
         "cooldown": "Rend",
         "cooldown_non_ult": "Stalker's Mark",
-        "duration": "Stalker's Mark",
+        "duration": "Eternal Night",
         "range": "Rend",
         "frequent": "Rend"
       },
@@ -511,7 +510,8 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Stalker",
-        "Bullet Resist Shredder"
+        "Bullet Resist Shredder",
+        "Fortitude"
       ],
       "abilityMaxPriority": [
         1,
@@ -935,8 +935,8 @@
           },
           "coreItems": [
             "Improved Spirit",
-            "Duration Extender",
-            "Swift Striker"
+            "Spirit Lifesteal",
+            "Duration Extender"
           ],
           "abilityMaxPriority": [
             3,
@@ -1248,7 +1248,8 @@
           "antiHealDelivery": "spirit",
           "coreItems": [
             "Spirit Lifesteal",
-            "Mystic Vulnerability"
+            "Mystic Vulnerability",
+            "Arcane Surge"
           ],
           "abilityMaxPriority": [
             1,
@@ -1944,7 +1945,7 @@
       "summary": "Durable shooter: even the abilities scale with the gun.",
       "imbue": {
         "damage": "Scrap Grenade",
-        "cooldown": "Royal Pestments",
+        "cooldown": "Scrap Grenade",
         "cooldown_non_ult": "Scrap Grenade",
         "duration": "Rule, Ratannia!",
         "range": "Scrap Grenade",
@@ -2236,8 +2237,7 @@
       "antiHealDelivery": "gun",
       "survival": "resist_hp",
       "coreItems": [
-        "Stalker",
-        "Hunter's Aura"
+        "Stalker"
       ],
       "abilityMaxPriority": [
         4,
