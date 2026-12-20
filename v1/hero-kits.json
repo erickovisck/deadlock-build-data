@@ -807,7 +807,7 @@
       }
     },
     "Holliday": {
-      "defaultArchetype": "keg_spirit",
+      "defaultArchetype": "rifle_gun",
       "archetypes": {
         "keg_spirit": {
           "name": "Spirit / Powder Keg and Crackshot",
@@ -1474,8 +1474,8 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Quicksilver Reload",
         "Improved Spirit",
+        "Quicksilver Reload",
         "Stamina Mastery"
       ],
       "abilityMaxPriority": [
@@ -2326,7 +2326,9 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Rapid Recharge"
+            "Rapid Recharge",
+            "Healbane",
+            "Mystic Reverb"
           ],
           "abilityMaxPriority": [
             1,
