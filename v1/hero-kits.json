@@ -143,7 +143,7 @@
       "coreItems": [
         "Improved Spirit",
         "Spirit Lifesteal",
-        "Healbane"
+        "Cold Front"
       ],
       "abilityMaxPriority": [
         3,
@@ -193,8 +193,8 @@
       ],
       "abilityMaxPriority": [
         1,
-        3,
         2,
+        3,
         4
       ]
     },
@@ -510,8 +510,8 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Stalker",
-        "Bullet Resist Shredder",
-        "Fortitude"
+        "Fortitude",
+        "Bullet Resist Shredder"
       ],
       "abilityMaxPriority": [
         1,
@@ -1146,8 +1146,8 @@
           "antiHealDelivery": "spirit",
           "survival": "resist_hp",
           "coreItems": [
-            "Improved Spirit",
-            "Torment Pulse"
+            "Torment Pulse",
+            "Improved Spirit"
           ],
           "abilityMaxPriority": [
             1,
@@ -1392,10 +1392,10 @@
             "Compress Cooldown"
           ],
           "abilityMaxPriority": [
-            4,
-            3,
             1,
-            2
+            3,
+            2,
+            4
           ]
         },
         "gun_barrage": {
@@ -1435,10 +1435,10 @@
             "Quicksilver Reload"
           ],
           "abilityMaxPriority": [
-            4,
-            3,
             1,
-            2
+            3,
+            2,
+            4
           ]
         }
       }
@@ -1625,9 +1625,9 @@
       ],
       "abilityMaxPriority": [
         1,
-        4,
+        3,
         2,
-        3
+        4
       ]
     },
     "Paige": {
@@ -1853,9 +1853,9 @@
             "Compress Cooldown"
           ],
           "abilityMaxPriority": [
+            3,
             2,
             1,
-            3,
             4
           ],
           "innate": {
@@ -1900,9 +1900,9 @@
             "frequent": "Enchanter's Satchel"
           },
           "abilityMaxPriority": [
+            3,
             2,
             1,
-            3,
             4
           ],
           "innate": {
@@ -2553,9 +2553,9 @@
       "summary": "Aerial sniper; the gun is the base, Assassinate wants spirit.",
       "imbue": {
         "damage": "Assassinate",
-        "cooldown": "Flight",
+        "cooldown": "Stake",
         "cooldown_non_ult": "Stake",
-        "duration": "Flight",
+        "duration": "Stake",
         "range": "Stake",
         "charges": "Assassinate",
         "frequent": "Crow Familiar"
