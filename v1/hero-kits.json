@@ -279,7 +279,7 @@
           "coreItems": [
             "Stalker",
             "Headhunter",
-            "Veil Walker"
+            "Spirit Snatch"
           ],
           "abilityMaxPriority": [
             3,
@@ -1961,8 +1961,8 @@
       "abilityMaxPriority": [
         1,
         2,
-        4,
-        3
+        3,
+        4
       ],
       "survival": "resist_hp"
     },
@@ -2237,7 +2237,8 @@
       "antiHealDelivery": "gun",
       "survival": "resist_hp",
       "coreItems": [
-        "Stalker"
+        "Stalker",
+        "Hunter's Aura"
       ],
       "abilityMaxPriority": [
         4,
@@ -2376,7 +2377,8 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Improved Spirit",
-        "Compress Cooldown"
+        "Compress Cooldown",
+        "Greater Expansion"
       ],
       "abilityMaxPriority": [
         1,
