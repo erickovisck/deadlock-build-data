@@ -1522,7 +1522,7 @@
       "coreItems": [
         "Suppressor",
         "Healbane",
-        "Mystic Vulnerability"
+        "Compress Cooldown"
       ],
       "abilityMaxPriority": [
         3,
@@ -1602,7 +1602,7 @@
       "summary": "Gun healing support: Healing Needles heal allies, Leech Therapy drains and Lurking Terrors locks down whoever looks at her.",
       "imbue": {
         "damage": "Leech Therapy",
-        "cooldown": "Leech Therapy",
+        "cooldown": "Lurking Terrors",
         "cooldown_non_ult": "Wretched Vapors",
         "duration": "Wretched Vapors",
         "range": "Leech Therapy",
@@ -1620,8 +1620,8 @@
       },
       "coreItems": [
         "Titanic Magazine",
-        "Healing Booster",
-        "Kinetic Dash"
+        "Kinetic Dash",
+        "Healing Booster"
       ],
       "abilityMaxPriority": [
         1,
@@ -2242,8 +2242,8 @@
       ],
       "abilityMaxPriority": [
         4,
-        1,
         2,
+        1,
         3
       ]
     },
@@ -2473,8 +2473,8 @@
       "antiHealDelivery": "gun",
       "coreItems": [
         "Fortitude",
-        "Fleetfoot",
-        "Cultist Sacrifice"
+        "Cultist Sacrifice",
+        "Fleetfoot"
       ],
       "abilityMaxPriority": [
         4,

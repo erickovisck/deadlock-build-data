@@ -39,7 +39,7 @@
     "Solomon": { "first": ["Witchmail", "Silencer", "Reactive Barrier"], "alternatives": ["Counterspell", "Spirit Shielding", "Debuff Reducer", "Spirit Resilience", "Dispel Magic", "Spellbreaker", "Indomitable", "Unstoppable"] },
     "The Doorman": { "first": ["Indomitable", "Cursed Relic", "Counterspell"], "alternatives": ["Dispel Magic", "Warp Stone", "Silence Wave", "Reactive Barrier", "Spirit Shielding", "Stamina Mastery", "Unstoppable"] },
     "Venator": { "first": ["Metal Skin", "Bullet Resilience", "Plated Armor"], "alternatives": ["Juggernaut", "Dispel Magic", "Debuff Reducer", "Weapon Shielding", "Rusted Barrel", "Disarming Hex", "Spirit Snatch", "Warp Stone"] },
-    "Victor": { "first": ["Healbane", "Inhibitor", "Crippling Headshot"], "alternatives": ["Silence Wave", "Decay", "Scourge", "Witchmail", "Toxic Bullets", "Silencer", "Counterspell", "Slowing Hex"] },
+    "Victor": { "first": ["Healbane", "Crippling Headshot", "Inhibitor"], "alternatives": ["Silence Wave", "Decay", "Scourge", "Witchmail", "Toxic Bullets", "Silencer", "Counterspell", "Slowing Hex"] },
     "Vindicta": { "first": ["Knockdown", "Phantom Strike", "Dispel Magic"], "alternatives": ["Plated Armor", "Juggernaut", "Suppressor", "Slowing Hex", "Counterspell", "Metal Skin", "Warp Stone"] },
     "Violet": { "first": ["Reactive Barrier", "Spirit Shielding", "Debuff Reducer"], "alternatives": ["Extra Stamina", "Dispel Magic", "Enduring Speed", "Warp Stone", "Silence Wave", "Healbane", "Toxic Bullets", "Knockdown"] },
     "Viscous": { "first": ["Silence Wave", "Rebuttal", "Knockdown"], "alternatives": ["Spirit Shielding", "Suppressor", "Warp Stone", "Cursed Relic"] },
