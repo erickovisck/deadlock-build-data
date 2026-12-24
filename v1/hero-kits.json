@@ -40,7 +40,7 @@
           "coreItems": [
             "Melee Charge",
             "Stalker",
-            "Bullet Resist Shredder"
+            "Hunter's Aura"
           ],
           "abilityMaxPriority": [
             2,
@@ -192,10 +192,10 @@
         "Weapon Shielding"
       ],
       "abilityMaxPriority": [
-        1,
         2,
-        3,
-        4
+        1,
+        4,
+        3
       ]
     },
     "Bebop": {
@@ -415,8 +415,8 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Healbane",
-        "Weapon Shielding"
+        "Weapon Shielding",
+        "Healbane"
       ],
       "abilityMaxPriority": [
         3,
@@ -459,8 +459,7 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Improved Spirit",
-        "Tankbuster"
+        "Improved Spirit"
       ],
       "abilityMaxPriority": [
         2,
@@ -646,6 +645,7 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
+        "Torment Pulse",
         "Improved Spirit"
       ],
       "abilityMaxPriority": [
@@ -688,8 +688,8 @@
       "antiHealDelivery": "hybrid",
       "coreItems": [
         "Improved Spirit",
-        "Compress Cooldown",
-        "Swift Striker"
+        "Sharpshooter",
+        "Compress Cooldown"
       ],
       "abilityMaxPriority": [
         2,
@@ -843,7 +843,8 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Rapid Recharge"
+            "Rapid Recharge",
+            "Improved Spirit"
           ],
           "abilityMaxPriority": [
             1,
@@ -886,8 +887,8 @@
           "antiHealDelivery": "gun",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Bullet Resist Shredder",
             "Headhunter",
+            "Bullet Resist Shredder",
             "Surge of Power"
           ],
           "abilityMaxPriority": [
@@ -1147,7 +1148,7 @@
           "survival": "resist_hp",
           "coreItems": [
             "Torment Pulse",
-            "Improved Spirit"
+            "Healbane"
           ],
           "abilityMaxPriority": [
             1,
@@ -1248,8 +1249,8 @@
           "antiHealDelivery": "spirit",
           "coreItems": [
             "Spirit Lifesteal",
-            "Mystic Vulnerability",
-            "Arcane Surge"
+            "Arcane Surge",
+            "Healbane"
           ],
           "abilityMaxPriority": [
             1,
@@ -1430,9 +1431,9 @@
           "antiHealDelivery": "gun",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Intensifying Magazine",
             "Swift Striker",
-            "Quicksilver Reload"
+            "Quicksilver Reload",
+            "Intensifying Magazine"
           ],
           "abilityMaxPriority": [
             1,
@@ -1520,8 +1521,8 @@
       "antiHealDelivery": "hybrid",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Suppressor",
         "Healbane",
+        "Suppressor",
         "Compress Cooldown"
       ],
       "abilityMaxPriority": [
@@ -1709,8 +1710,7 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Guardian Ward",
-            "Compress Cooldown"
+            "Guardian Ward"
           ],
           "abilityMaxPriority": [
             1,
@@ -1748,7 +1748,7 @@
           "imbue": {
             "damage": "Kinetic Carbine",
             "cooldown": "Kinetic Carbine",
-            "cooldown_non_ult": "Kinetic Carbine",
+            "cooldown_non_ult": "Pulse Grenade",
             "duration": "Pulse Grenade",
             "range": "Pulse Grenade",
             "charges": "Time Wall",
@@ -1792,7 +1792,7 @@
           },
           "imbue": {
             "damage": "Pulse Grenade",
-            "cooldown": "Pulse Grenade",
+            "cooldown": "Paradoxical Swap",
             "cooldown_non_ult": "Pulse Grenade",
             "duration": "Pulse Grenade",
             "range": "Pulse Grenade",
@@ -1803,9 +1803,9 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
+            "Cold Front",
             "Slowing Hex",
-            "Superior Duration",
-            "Duration Extender"
+            "Superior Duration"
           ],
           "abilityMaxPriority": [
             3,
@@ -1955,8 +1955,8 @@
       "primaryInvestment": "weapon",
       "antiHealDelivery": "hybrid",
       "coreItems": [
-        "Fortitude",
-        "Opening Rounds"
+        "Opening Rounds",
+        "Fortitude"
       ],
       "abilityMaxPriority": [
         1,
@@ -2042,7 +2042,7 @@
           "summary": "Area caster; Power Surge allows a gun build.",
           "imbue": {
             "damage": "Lightning Ball",
-            "cooldown": "Storm Cloud",
+            "cooldown": "Power Surge",
             "cooldown_non_ult": "Static Charge",
             "duration": "Power Surge",
             "range": "Lightning Ball",
@@ -2050,7 +2050,8 @@
             "frequent": "Lightning Ball"
           },
           "coreItems": [
-            "Spirit Lifesteal"
+            "Spirit Lifesteal",
+            "Healbane"
           ],
           "abilityMaxPriority": [
             3,
@@ -2148,7 +2149,7 @@
           "coreItems": [
             "Mystic Vulnerability",
             "Healbane",
-            "Cold Front"
+            "Spirit Lifesteal"
           ],
           "abilityMaxPriority": [
             2,
@@ -2193,7 +2194,7 @@
           "coreItems": [
             "Cold Front",
             "Dispel Magic",
-            "Healbane"
+            "Decay"
           ],
           "abilityMaxPriority": [
             2,
@@ -2319,7 +2320,7 @@
             "damage": "Vexing Bolt",
             "cooldown": "Audience Participation",
             "cooldown_non_ult": "Rabbit Hex",
-            "duration": "Spectral Assistant",
+            "duration": "Rabbit Hex",
             "range": "Vexing Bolt",
             "frequent": "Vexing Bolt"
           },
@@ -2328,8 +2329,7 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Rapid Recharge",
-            "Healbane",
-            "Mystic Reverb"
+            "Healbane"
           ],
           "abilityMaxPriority": [
             1,
@@ -2574,13 +2574,13 @@
       "coreItems": [
         "Rapid Recharge",
         "Long Range",
-        "Opening Rounds"
+        "Swift Striker"
       ],
       "abilityMaxPriority": [
         1,
+        3,
         2,
-        4,
-        3
+        4
       ]
     },
     "Violet": {
@@ -2903,7 +2903,7 @@
       "summary": "Gun duelist with spirit cards.",
       "imbue": {
         "damage": "Card Trick",
-        "cooldown": "Telekinesis",
+        "cooldown": "Card Trick",
         "cooldown_non_ult": "Project Mind",
         "duration": "Full Auto",
         "range": "Telekinesis",
