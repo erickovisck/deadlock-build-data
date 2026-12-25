@@ -188,6 +188,7 @@
       "antiHealDelivery": "hybrid",
       "survival": "barrier_cleanse",
       "coreItems": [
+        "Healbane",
         "Torment Pulse",
         "Weapon Shielding"
       ],
@@ -415,7 +416,6 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Weapon Shielding",
         "Healbane"
       ],
       "abilityMaxPriority": [
@@ -1148,7 +1148,8 @@
           "survival": "resist_hp",
           "coreItems": [
             "Torment Pulse",
-            "Healbane"
+            "Healbane",
+            "Rapid Recharge"
           ],
           "abilityMaxPriority": [
             1,
