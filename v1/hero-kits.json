@@ -331,7 +331,7 @@
       "antiHealDelivery": "gun",
       "survival": "resist_hp",
       "coreItems": [
-        "Lifestrike"
+        "Melee Charge"
       ],
       "abilityMaxPriority": [
         1,
@@ -887,8 +887,8 @@
           "antiHealDelivery": "gun",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Headhunter",
             "Bullet Resist Shredder",
+            "Headhunter",
             "Surge of Power"
           ],
           "abilityMaxPriority": [
@@ -1711,7 +1711,7 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Guardian Ward"
+            "Compress Cooldown"
           ],
           "abilityMaxPriority": [
             1,
@@ -1760,8 +1760,8 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Sharpshooter",
-            "Fortitude",
-            "Opening Rounds"
+            "Opening Rounds",
+            "Fortitude"
           ],
           "abilityMaxPriority": [
             3,
@@ -2194,8 +2194,8 @@
           "survival": "resist_hp",
           "coreItems": [
             "Cold Front",
-            "Dispel Magic",
-            "Decay"
+            "Decay",
+            "Dispel Magic"
           ],
           "abilityMaxPriority": [
             2,
@@ -2625,8 +2625,8 @@
       ],
       "abilityMaxPriority": [
         1,
-        3,
         4,
+        3,
         2
       ]
     },
