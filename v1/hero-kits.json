@@ -34,7 +34,7 @@
             "cooldown": "Shoulder Charge",
             "cooldown_non_ult": "Shoulder Charge",
             "duration": "Shoulder Charge",
-            "range": "Seismic Impact",
+            "range": "Siphon Life",
             "frequent": "Shoulder Charge"
           },
           "coreItems": [
@@ -189,8 +189,8 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Healbane",
-        "Torment Pulse",
-        "Weapon Shielding"
+        "Weapon Shielding",
+        "Torment Pulse"
       ],
       "abilityMaxPriority": [
         2,
@@ -645,8 +645,7 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Torment Pulse",
-        "Improved Spirit"
+        "Torment Pulse"
       ],
       "abilityMaxPriority": [
         2,
@@ -888,8 +887,8 @@
           "survival": "barrier_cleanse",
           "coreItems": [
             "Bullet Resist Shredder",
-            "Headhunter",
-            "Surge of Power"
+            "Rapid Recharge",
+            "Recharging Rush"
           ],
           "abilityMaxPriority": [
             1,
@@ -1343,7 +1342,8 @@
       "antiHealDelivery": "spirit",
       "coreItems": [
         "Quicksilver Reload",
-        "Improved Spirit"
+        "Improved Spirit",
+        "Healbane"
       ],
       "abilityMaxPriority": [
         1,
@@ -1793,7 +1793,7 @@
           },
           "imbue": {
             "damage": "Pulse Grenade",
-            "cooldown": "Paradoxical Swap",
+            "cooldown": "Pulse Grenade",
             "cooldown_non_ult": "Pulse Grenade",
             "duration": "Pulse Grenade",
             "range": "Pulse Grenade",
@@ -1804,9 +1804,9 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Cold Front",
-            "Slowing Hex",
-            "Superior Duration"
+            "Arcane Surge",
+            "Duration Extender",
+            "Spirit Lifesteal"
           ],
           "abilityMaxPriority": [
             3,
@@ -2051,8 +2051,8 @@
             "frequent": "Lightning Ball"
           },
           "coreItems": [
-            "Spirit Lifesteal",
-            "Healbane"
+            "Healbane",
+            "Spirit Lifesteal"
           ],
           "abilityMaxPriority": [
             3,
