@@ -686,8 +686,8 @@
       "primaryInvestment": "weapon",
       "antiHealDelivery": "hybrid",
       "coreItems": [
-        "Improved Spirit",
         "Sharpshooter",
+        "Improved Spirit",
         "Compress Cooldown"
       ],
       "abilityMaxPriority": [
@@ -1181,10 +1181,10 @@
           },
           "imbue": {
             "damage": "Arctic Beam",
-            "cooldown": "Frost Grenade",
+            "cooldown": "Frozen Shelter",
             "cooldown_non_ult": "Ice Path",
-            "duration": "Frozen Shelter",
-            "range": "Arctic Beam",
+            "duration": "Arctic Beam",
+            "range": "Frost Grenade",
             "charges": "Frost Grenade",
             "frequent": "Frost Grenade"
           },
@@ -1198,8 +1198,8 @@
           "antiHealDelivery": "spirit",
           "survival": "resist_hp",
           "coreItems": [
-            "Healing Booster",
             "Improved Spirit",
+            "Healing Booster",
             "Rapid Recharge"
           ],
           "abilityMaxPriority": [
@@ -1948,10 +1948,10 @@
         "damage": "Scrap Grenade",
         "cooldown": "Scrap Grenade",
         "cooldown_non_ult": "Scrap Grenade",
-        "duration": "Rule, Ratannia!",
+        "duration": "Royal Pestments",
         "range": "Scrap Grenade",
         "charges": "Rat Swarm",
-        "frequent": "Rat Swarm"
+        "frequent": "Royal Pestments"
       },
       "primaryInvestment": "weapon",
       "antiHealDelivery": "hybrid",
