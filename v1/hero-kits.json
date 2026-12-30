@@ -419,10 +419,10 @@
         "Healbane"
       ],
       "abilityMaxPriority": [
-        3,
         1,
+        4,
         2,
-        4
+        3
       ]
     },
     "Deadman Danny": {
@@ -936,7 +936,7 @@
           "coreItems": [
             "Improved Spirit",
             "Spirit Lifesteal",
-            "Duration Extender"
+            "Swift Striker"
           ],
           "abilityMaxPriority": [
             3,
@@ -1482,8 +1482,8 @@
       ],
       "abilityMaxPriority": [
         1,
-        2,
         3,
+        2,
         4
       ]
     },
@@ -1523,8 +1523,8 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Healbane",
-        "Suppressor",
-        "Compress Cooldown"
+        "Compress Cooldown",
+        "Suppressor"
       ],
       "abilityMaxPriority": [
         3,
@@ -1702,7 +1702,7 @@
             "damage": "Bookwyrm",
             "cooldown": "Plot Armor",
             "cooldown_non_ult": "Bookwyrm",
-            "duration": "Captivating Read",
+            "duration": "Bookwyrm",
             "range": "Captivating Read",
             "charges": "Bookwyrm",
             "frequent": "Bookwyrm"
@@ -2051,8 +2051,7 @@
             "frequent": "Lightning Ball"
           },
           "coreItems": [
-            "Healbane",
-            "Spirit Lifesteal"
+            "Healbane"
           ],
           "abilityMaxPriority": [
             3,
