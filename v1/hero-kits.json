@@ -34,7 +34,7 @@
             "cooldown": "Shoulder Charge",
             "cooldown_non_ult": "Shoulder Charge",
             "duration": "Shoulder Charge",
-            "range": "Siphon Life",
+            "range": "Seismic Impact",
             "frequent": "Shoulder Charge"
           },
           "coreItems": [
@@ -634,7 +634,7 @@
       "summary": "Summoner: summons and area denial with spirit.",
       "imbue": {
         "damage": "Borrowed Decree",
-        "cooldown": "Grasping Hands",
+        "cooldown": "Borrowed Decree",
         "cooldown_non_ult": "Grasping Hands",
         "duration": "Borrowed Decree",
         "range": "Grasping Hands",
@@ -645,12 +645,12 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Torment Pulse"
+        "Weapon Shielding"
       ],
       "abilityMaxPriority": [
-        2,
-        3,
         1,
+        3,
+        2,
         4
       ]
     },
@@ -686,9 +686,9 @@
       "primaryInvestment": "weapon",
       "antiHealDelivery": "hybrid",
       "coreItems": [
-        "Sharpshooter",
         "Improved Spirit",
-        "Compress Cooldown"
+        "Compress Cooldown",
+        "Swift Striker"
       ],
       "abilityMaxPriority": [
         2,
@@ -1044,8 +1044,8 @@
           "antiHealDelivery": "spirit",
           "survival": "barrier_cleanse",
           "coreItems": [
-            "Healbane",
-            "Slowing Hex"
+            "Slowing Hex",
+            "Healbane"
           ],
           "abilityMaxPriority": [
             2,
@@ -1091,7 +1091,7 @@
           "coreItems": [
             "Titanic Magazine",
             "Tesla Bullets",
-            "Capacitor"
+            "Active Reload"
           ],
           "abilityMaxPriority": [
             2,
@@ -1147,7 +1147,6 @@
           "survival": "resist_hp",
           "coreItems": [
             "Torment Pulse",
-            "Healbane",
             "Rapid Recharge"
           ],
           "abilityMaxPriority": [
@@ -1432,9 +1431,9 @@
           "antiHealDelivery": "gun",
           "survival": "barrier_cleanse",
           "coreItems": [
+            "Intensifying Magazine",
             "Swift Striker",
-            "Quicksilver Reload",
-            "Intensifying Magazine"
+            "Quicksilver Reload"
           ],
           "abilityMaxPriority": [
             1,
@@ -1524,7 +1523,7 @@
       "coreItems": [
         "Healbane",
         "Compress Cooldown",
-        "Suppressor"
+        "Mystic Vulnerability"
       ],
       "abilityMaxPriority": [
         3,
@@ -1792,7 +1791,7 @@
             "duration": "Time Wall holds for longer"
           },
           "imbue": {
-            "damage": "Pulse Grenade",
+            "damage": "Kinetic Carbine",
             "cooldown": "Pulse Grenade",
             "cooldown_non_ult": "Pulse Grenade",
             "duration": "Pulse Grenade",
@@ -2147,9 +2146,8 @@
           "antiHealDelivery": "spirit",
           "survival": "resist_hp",
           "coreItems": [
-            "Mystic Vulnerability",
             "Healbane",
-            "Spirit Lifesteal"
+            "Mystic Vulnerability"
           ],
           "abilityMaxPriority": [
             2,
@@ -2428,10 +2426,10 @@
         "Rapid Recharge"
       ],
       "abilityMaxPriority": [
-        2,
-        3,
         1,
-        4
+        3,
+        4,
+        2
       ]
     },
     "Venator": {
@@ -2473,8 +2471,7 @@
       "antiHealDelivery": "gun",
       "coreItems": [
         "Fortitude",
-        "Cultist Sacrifice",
-        "Fleetfoot"
+        "Cultist Sacrifice"
       ],
       "abilityMaxPriority": [
         4,
@@ -2671,9 +2668,9 @@
           ],
           "abilityMaxPriority": [
             1,
-            2,
+            4,
             3,
-            4
+            2
           ]
         },
         "fist_gun": {
@@ -2716,9 +2713,9 @@
           ],
           "abilityMaxPriority": [
             1,
-            2,
+            4,
             3,
-            4
+            2
           ]
         }
       }
@@ -2763,8 +2760,8 @@
       "antiHealDelivery": "hybrid",
       "coreItems": [
         "Quicksilver Reload",
-        "Bullet Resist Shredder",
-        "Tesla Bullets"
+        "Tesla Bullets",
+        "Bullet Resist Shredder"
       ],
       "abilityMaxPriority": [
         3,
@@ -2817,9 +2814,9 @@
           "antiHealDelivery": "hybrid",
           "survival": "resist_hp",
           "coreItems": [
-            "Titanic Magazine",
             "Quicksilver Reload",
-            "Swift Striker"
+            "Swift Striker",
+            "Titanic Magazine"
           ],
           "abilityMaxPriority": [
             1,
