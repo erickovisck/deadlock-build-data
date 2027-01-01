@@ -740,8 +740,8 @@
           ],
           "abilityMaxPriority": [
             1,
-            2,
             3,
+            2,
             4
           ],
           "innate": {
@@ -789,8 +789,8 @@
           ],
           "abilityMaxPriority": [
             1,
-            2,
             3,
+            2,
             4
           ],
           "innate": {
@@ -2517,8 +2517,8 @@
       "survival": "resist_hp",
       "coreItems": [
         "Spirit Lifesteal",
-        "Healing Booster",
-        "Improved Spirit"
+        "Improved Spirit",
+        "Healing Booster"
       ],
       "abilityMaxPriority": [
         1,
@@ -2621,9 +2621,9 @@
       ],
       "abilityMaxPriority": [
         1,
+        2,
         4,
-        3,
-        2
+        3
       ]
     },
     "Viscous": {
