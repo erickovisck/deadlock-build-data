@@ -509,13 +509,13 @@
       "survival": "barrier_cleanse",
       "coreItems": [
         "Stalker",
-        "Fortitude",
-        "Bullet Resist Shredder"
+        "Bullet Resist Shredder",
+        "Kinetic Dash"
       ],
       "abilityMaxPriority": [
         1,
-        2,
         3,
+        2,
         4
       ]
     },
@@ -1198,8 +1198,8 @@
           "survival": "resist_hp",
           "coreItems": [
             "Improved Spirit",
-            "Healing Booster",
-            "Rapid Recharge"
+            "Rapid Recharge",
+            "Healing Booster"
           ],
           "abilityMaxPriority": [
             1,
@@ -1378,7 +1378,7 @@
           },
           "imbue": {
             "damage": "Mini Turret",
-            "cooldown": "Heavy Barrage",
+            "cooldown": "Mini Turret",
             "cooldown_non_ult": "Spectral Wall",
             "duration": "Heavy Barrage",
             "range": "Mini Turret",
@@ -1475,8 +1475,8 @@
       "antiHealDelivery": "spirit",
       "survival": "barrier_cleanse",
       "coreItems": [
-        "Improved Spirit",
         "Quicksilver Reload",
+        "Improved Spirit",
         "Stamina Mastery"
       ],
       "abilityMaxPriority": [
